@@ -1,0 +1,74 @@
+/*
+🎯 Proyecto: Tarjeta de Presentación Personal
+Requisitos técnicos
+
+HTML + CSS separados
+
+Usar:
+
+1) padding, margin
+
+2) Colores legibles
+
+3) Tipografía clara
+
+
+Diseño (UI)
+
+1) Una tarjeta centrada
+
+2) Fondo claro
+
+3) Texto oscuro
+
+4) Bordes suaves
+
+
+UX
+
+1) Texto fácil de leer
+
+2) Espaciado cómodo
+
+*/
+body {
+    background-color: bisque;
+    /*16 px es mejor para accesibilidad*/
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: red;
+}
+
+.card {
+
+    margin: 50px 700px;
+    max-width: 500px;
+    text-align: center;
+    padding: 4px 20px;
+    background-color: darksalmon;
+    color: black;
+    border: 1px solid red;
+}
+
+.card h1 {
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+
+.card img {
+    max-width: 250px;
+    border-radius: 215px;
+
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: 100;
+    text-align: justify;
+}
